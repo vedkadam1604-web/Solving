@@ -66,3 +66,7 @@
 ### 2026-11-26
 
 - CAP theorem: a distributed system can only guarantee two of consistency, availability, partition tolerance.
+
+### 2026-11-30
+
+- Load balancers distribute requests across multiple servers.
