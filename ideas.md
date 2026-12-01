@@ -114,3 +114,5 @@
 - **2026-11-27**: Make a personal dashboard that tracks reading progress.
 
 - **2026-11-28**: Automate dependency updates with a custom bot.
+
+- **2026-12-01**: Create a VS Code extension that times how long you spend per file.
