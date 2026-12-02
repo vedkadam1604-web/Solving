@@ -116,3 +116,5 @@
 - **2026-11-28**: Automate dependency updates with a custom bot.
 
 - **2026-12-01**: Create a VS Code extension that times how long you spend per file.
+
+- **2026-12-02**: Experiment with WASM for running Python in the browser.
