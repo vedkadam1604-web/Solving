@@ -50,3 +50,7 @@
 ### 2026-12-03
 
 - Merge sort is stable and runs in O(n log n).
+
+### 2026-12-03
+
+- Dynamic programming avoids recomputation via memoisation.
