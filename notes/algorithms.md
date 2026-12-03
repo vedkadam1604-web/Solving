@@ -46,3 +46,7 @@
 ### 2026-11-25
 
 - Binary search works on sorted arrays in O(log n).
+
+### 2026-12-03
+
+- Merge sort is stable and runs in O(n log n).
