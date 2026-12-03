@@ -118,3 +118,5 @@
 - **2026-12-01**: Create a VS Code extension that times how long you spend per file.
 
 - **2026-12-02**: Experiment with WASM for running Python in the browser.
+
+- **2026-12-03**: Build a CLI tool to visualise git history as a flamegraph.
