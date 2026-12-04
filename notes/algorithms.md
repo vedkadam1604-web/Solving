@@ -54,3 +54,7 @@
 ### 2026-12-03
 
 - Dynamic programming avoids recomputation via memoisation.
+
+### 2026-12-04
+
+- A heap is a complete binary tree satisfying the heap property.
