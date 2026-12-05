@@ -58,3 +58,7 @@
 ### 2026-12-04
 
 - A heap is a complete binary tree satisfying the heap property.
+
+### 2026-12-05
+
+- Dijkstra's algorithm requires non-negative edge weights.
