@@ -70,3 +70,7 @@
 ### 2026-11-30
 
 - Load balancers distribute requests across multiple servers.
+
+### 2026-12-08
+
+- Message queues decouple producers from consumers.
