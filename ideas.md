@@ -130,3 +130,5 @@
 - **2026-12-07**: Create a browser extension that highlights deprecated APIs.
 
 - **2026-12-08**: Automate dependency updates with a custom bot.
+
+- **2026-12-08**: Build a tiny static site generator in under 200 lines.
