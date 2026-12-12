@@ -74,3 +74,7 @@
 ### 2026-12-08
 
 - Message queues decouple producers from consumers.
+
+### 2026-12-12
+
+- CDNs cache static assets closer to end users.
