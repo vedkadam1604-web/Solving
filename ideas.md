@@ -136,3 +136,5 @@
 - **2026-12-11**: Build a tiny static site generator in under 200 lines.
 
 - **2026-12-11**: Automate dependency updates with a custom bot.
+
+- **2026-12-12**: Experiment with WASM for running Python in the browser.
