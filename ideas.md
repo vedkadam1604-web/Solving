@@ -138,3 +138,5 @@
 - **2026-12-11**: Automate dependency updates with a custom bot.
 
 - **2026-12-12**: Experiment with WASM for running Python in the browser.
+
+- **2026-12-13**: Write a script that auto-generates release notes from PR titles.
