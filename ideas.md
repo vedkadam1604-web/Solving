@@ -142,3 +142,5 @@
 - **2026-12-13**: Write a script that auto-generates release notes from PR titles.
 
 - **2026-12-14**: Write a fuzzer for a config parser to catch edge cases.
+
+- **2026-12-14**: Build a tiny static site generator in under 200 lines.
