@@ -58,3 +58,7 @@
 ### 2026-12-11
 
 - Type hints improve readability and enable static analysis.
+
+### 2026-12-15
+
+- `functools.lru_cache` is great for caching recursive calls.
