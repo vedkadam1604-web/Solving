@@ -66,3 +66,7 @@
 ### 2026-12-06
 
 - A heap is a complete binary tree satisfying the heap property.
+
+### 2026-12-15
+
+- Merge sort is stable and runs in O(n log n).
