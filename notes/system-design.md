@@ -78,3 +78,7 @@
 ### 2026-12-12
 
 - CDNs cache static assets closer to end users.
+
+### 2026-12-15
+
+- CAP theorem: a distributed system can only guarantee two of consistency, availability, partition tolerance.

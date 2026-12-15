@@ -144,3 +144,5 @@
 - **2026-12-14**: Write a fuzzer for a config parser to catch edge cases.
 
 - **2026-12-14**: Build a tiny static site generator in under 200 lines.
+
+- **2026-12-15**: Experiment with WASM for running Python in the browser.
