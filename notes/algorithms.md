@@ -74,3 +74,7 @@
 ### 2026-12-16
 
 - Merge sort is stable and runs in O(n log n).
+
+### 2026-12-16
+
+- Merge sort is stable and runs in O(n log n).
