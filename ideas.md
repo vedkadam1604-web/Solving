@@ -146,3 +146,5 @@
 - **2026-12-14**: Build a tiny static site generator in under 200 lines.
 
 - **2026-12-15**: Experiment with WASM for running Python in the browser.
+
+- **2026-12-16**: Build a CLI tool to visualise git history as a flamegraph.
