@@ -152,3 +152,5 @@
 - **2026-12-17**: Build a CLI tool to visualise git history as a flamegraph.
 
 - **2026-12-18**: Build a tiny static site generator in under 200 lines.
+
+- **2026-12-18**: Make a personal dashboard that tracks reading progress.
