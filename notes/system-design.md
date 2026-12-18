@@ -82,3 +82,7 @@
 ### 2026-12-15
 
 - CAP theorem: a distributed system can only guarantee two of consistency, availability, partition tolerance.
+
+### 2026-12-18
+
+- Horizontal scaling adds more machines; vertical scaling adds more resources to one machine.
