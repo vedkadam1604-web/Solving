@@ -82,3 +82,7 @@
 ### 2026-12-17
 
 - Dijkstra's algorithm requires non-negative edge weights.
+
+### 2026-12-18
+
+- Dijkstra's algorithm requires non-negative edge weights.
