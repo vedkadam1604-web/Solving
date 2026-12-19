@@ -86,3 +86,7 @@
 ### 2026-12-18
 
 - Dijkstra's algorithm requires non-negative edge weights.
+
+### 2026-12-19
+
+- Dynamic programming avoids recomputation via memoisation.
