@@ -156,3 +156,5 @@
 - **2026-12-18**: Make a personal dashboard that tracks reading progress.
 
 - **2026-12-19**: Build a CLI tool to visualise git history as a flamegraph.
+
+- **2026-12-20**: Build a CLI tool to visualise git history as a flamegraph.
