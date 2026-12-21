@@ -62,3 +62,7 @@
 ### 2026-12-15
 
 - `functools.lru_cache` is great for caching recursive calls.
+
+### 2026-12-21
+
+- Use `dataclasses` to auto-generate `__init__`, `__repr__`, and `__eq__`.
