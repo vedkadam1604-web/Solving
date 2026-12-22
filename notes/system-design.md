@@ -86,3 +86,7 @@
 ### 2026-12-18
 
 - Horizontal scaling adds more machines; vertical scaling adds more resources to one machine.
+
+### 2026-12-22
+
+- Horizontal scaling adds more machines; vertical scaling adds more resources to one machine.

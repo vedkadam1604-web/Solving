@@ -160,3 +160,5 @@
 - **2026-12-20**: Build a CLI tool to visualise git history as a flamegraph.
 
 - **2026-12-22**: Experiment with WASM for running Python in the browser.
+
+- **2026-12-22**: Make a personal dashboard that tracks reading progress.
