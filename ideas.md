@@ -162,3 +162,5 @@
 - **2026-12-22**: Experiment with WASM for running Python in the browser.
 
 - **2026-12-22**: Make a personal dashboard that tracks reading progress.
+
+- **2026-12-23**: Build a tiny static site generator in under 200 lines.
