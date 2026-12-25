@@ -94,3 +94,7 @@
 ### 2026-12-24
 
 - CDNs cache static assets closer to end users.
+
+### 2026-12-25
+
+- Horizontal scaling adds more machines; vertical scaling adds more resources to one machine.
