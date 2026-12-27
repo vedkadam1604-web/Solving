@@ -164,3 +164,5 @@
 - **2026-12-22**: Make a personal dashboard that tracks reading progress.
 
 - **2026-12-23**: Build a tiny static site generator in under 200 lines.
+
+- **2026-12-27**: Write a fuzzer for a config parser to catch edge cases.
