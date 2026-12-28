@@ -166,3 +166,5 @@
 - **2026-12-23**: Build a tiny static site generator in under 200 lines.
 
 - **2026-12-27**: Write a fuzzer for a config parser to catch edge cases.
+
+- **2026-12-28**: Build a CLI tool to visualise git history as a flamegraph.
