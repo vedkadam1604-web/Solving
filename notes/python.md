@@ -66,3 +66,7 @@
 ### 2026-12-21
 
 - Use `dataclasses` to auto-generate `__init__`, `__repr__`, and `__eq__`.
+
+### 2026-12-29
+
+- `pathlib.Path` is the modern way to handle file paths.
