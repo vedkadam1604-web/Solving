@@ -98,3 +98,7 @@
 ### 2026-12-24
 
 - Dijkstra's algorithm requires non-negative edge weights.
+
+### 2026-12-29
+
+- Merge sort is stable and runs in O(n log n).
