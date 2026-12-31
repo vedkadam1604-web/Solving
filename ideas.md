@@ -170,3 +170,5 @@
 - **2026-12-28**: Build a CLI tool to visualise git history as a flamegraph.
 
 - **2026-12-31**: Create a browser extension that highlights deprecated APIs.
+
+- **2026-12-31**: Write a fuzzer for a config parser to catch edge cases.
