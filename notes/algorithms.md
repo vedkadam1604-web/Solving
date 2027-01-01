@@ -102,3 +102,7 @@
 ### 2026-12-29
 
 - Merge sort is stable and runs in O(n log n).
+
+### 2027-01-01
+
+- A heap is a complete binary tree satisfying the heap property.
